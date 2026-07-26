@@ -1,0 +1,44 @@
+{
+  "citywide_avg_cooling_centers_within_1mi": 6.05,
+  "citywide_avg_near_transit_within_1mi": 5.12,
+  "citywide_pct_cooling_centers_near_transit": 0.843,
+  "affected_areas": [
+    {
+      "community": "EAST GARFIELD PARK",
+      "cooling_centers_within_1mi": 10,
+      "near_transit_within_1mi": 9,
+      "nearest_cooling_center_mi": 0.0,
+      "pct_near_transit": 0.9
+    },
+    {
+      "community": "MCKINLEY PARK",
+      "cooling_centers_within_1mi": 3,
+      "near_transit_within_1mi": 3,
+      "nearest_cooling_center_mi": 0.0,
+      "pct_near_transit": 1.0
+    },
+    {
+      "community": "NEW CITY",
+      "cooling_centers_within_1mi": 13,
+      "near_transit_within_1mi": 11,
+      "nearest_cooling_center_mi": 0.0,
+      "pct_near_transit": 0.8461538461538461
+    },
+    {
+      "community": "CHICAGO LAWN",
+      "cooling_centers_within_1mi": 7,
+      "near_transit_within_1mi": 6,
+      "nearest_cooling_center_mi": 0.0,
+      "pct_near_transit": 0.8571428571428571
+    },
+    {
+      "community": "ENGLEWOOD",
+      "cooling_centers_within_1mi": 12,
+      "near_transit_within_1mi": 12,
+      "nearest_cooling_center_mi": 0.0,
+      "pct_near_transit": 1.0
+    }
+  ],
+  "n_heat_deaths_chicago_2026": 6,
+  "n_heat_deaths_total_2026": 7
+}
